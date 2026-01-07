@@ -1,0 +1,266 @@
+<head>
+    <style>
+        /* I-paste ito sa loob ng style tag */
+        :root {
+            --bg-color: #f3d1e1; 
+            --accent-color: #8b4367; 
+            --card-bg: #ffffff;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            color: var(--accent-color);
+            font-size: 2rem;
+            margin-top: 50px;
+            margin-bottom: 30px;
+            text-transform: uppercase;
+        }
+
+        /* Achievements Layout */
+        .grid-layout {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            padding: 20px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        /* Hobbies Layout */
+        .hobbies-tags {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .tag {
+            background: var(--card-bg);
+            padding: 10px 20px;
+            border-radius: 50px;
+            font-weight: bold;
+            color: var(--accent-color);
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+
+
+
+
+
+/* CARD CONTAINER */
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+/* CARD DESIGN */
+.card {
+  background: white;
+  padding: 18px 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  cursor: pointer;
+  font-size: 16px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* HOVER EFFECT */
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+
+/* CLICK ANIMATION */
+.card.active {
+  animation: bounce 0.5s ease;
+}
+
+/* BOUNCE KEYFRAMES */
+@keyframes bounce {
+  0%   { transform: scale(1); }
+  30%  { transform: scale(1.1) rotate(2deg); }
+  60%  { transform: scale(0.95) rotate(-2deg); }
+  100% { transform: scale(1); }
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif
+    padding: 50px
+    background-color: 
+    .profile-pic {
+  width: 150px;        /* change size here */
+  height: 150px;       /* must match width */
+  border-radius: 50%;  /* makes it a circle */
+  object-fit: cover;   /* prevents stretching */
+}
+
+}
+header h1 {
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);          
+    padding: 20px 40px;
+    border-radius: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.1);
+    text-transform: uppercase;
+    letter-spacing: 5px;
+}
+
+header h1 {
+    font-size: 80px; 
+    background: url('grace.jpg'); 
+    background-size: cover;
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    font-weight: bold;
+}
+header h1 {
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-15px); }
+    100% { transform: translateY(0px)
+
+<header>
+  <img src="grace.jpg" class="profile-pic" alt="My Photo">
+  <h1>Hi, I'm Grace 💖</h1>
+  <p>Creative • Curious • Always Improving</p>
+</header>
+
+<section>
+  <h2>About Me</h2>
+  <div class="card">
+    <p>
+      I love pink and white colors, enjoy food, and exploring new places.
+      I enjoy being alone, learning new things, and improving myself.
+    </p>
+  </div>
+</section>
+
+<section>
+  <h2>Hobbies</h2>
+  <div class="card">💃 Dancing</div>
+  <div class="card">🎨 Drawing</div>
+  <div class="card">🎬 Watching Anime & K-Drama</div>
+  <div class="card">🍔 Eating</div>
+</section>
+
+<section>
+  <h2>Skills</h2>
+  <div class="card">Drawing</div>
+  <div class="card">Dancing</div>
+  <div class="card">Styling</div>
+  <div class="card">Sewing</div>
+</section>
+
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #fff0f6, #f6f2ff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* MAIN CARD */
+.card {
+  background: #ffffff;
+  padding: 40px;
+  width: 360px;
+  border-radius: 24px;
+  text-align: center;
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.08);
+}
+
+/* IMAGE */
+.profile-img {
+  width: 160px;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 20px;
+  margin-bottom: 25px;
+}
+
+/* TEXT */
+h1 {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+h1 span {
+  color: #d37ab8;
+}
+
+.tagline {
+  font-size: 14px;
+  color: #999;
+  margin-bottom: 22px;
+  letter-spacing: 1px;
+}
+
+.about {
+  font-size: 14px;
+  line-height: 1.8;
+  color: #555;
+  margin-bottom: 28px;
+}
+
+/* BUTTONS */
+.buttons {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+}
+
+.btn {
+  text-decoration: none;
+  padding: 10px 18px;
+  border-radius: 20px;
+  background: #f4c2dd;
+  color: #fff;
+  font-size: 13px;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #e7a9cb;
+}
+
+.btn.outline {
+  background: transparent;
+  border: 1.5px solid #f4c2dd;
+  color: #d37ab8;
+}
+
+.btn.outline:hover {
+  background: #fdf2f8;
+}
+
+
+
